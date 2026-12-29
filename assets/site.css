@@ -42,3 +42,8 @@ h3{margin:0 0 4px;font-size:19px;line-height:1.5}.tasks p,.ev p{margin:0;color:v
 .q{margin:40px 0 8px;font-size:26px}.faqs details{background:#fff;border:1px solid var(--bd);border-radius:4px;padding:14px 20px;margin-top:8px}.faqs summary{font-weight:700;cursor:pointer}.faqs p{margin:6px 0 0;color:var(--mut)}
 .end{margin-top:30px}.btn.l{background:#fff;color:var(--p)}.btn.l:hover{background:var(--pl)}
 @media(max-width:860px){.hv{grid-template-columns:minmax(0,1fr)}}
+/* لون لكل فئة في صفحة الدخول */
+.go[data-as=faculty]{background:#e3f5e9;border-color:#1c7a45}.go[data-as=faculty] b{color:#14592f}
+.go[data-as=center]{background:#e1f1fb;border-color:#0a6eaa}.go[data-as=center] b{color:#0b4a70}
+.go[data-as] span{color:#46404f}
+.go[data-as=faculty]:hover{background:#cfecd9}.go[data-as=center]:hover{background:#cbe6f7}
