@@ -11,14 +11,15 @@
 
   var qs = new URLSearchParams(location.search), req = /^[A-Z0-9-]{5,30}$/.test(qs.get('r') || '') ? qs.get('r') : '';
   var ok = function (v) { return v === 'center' || v === 'faculty' ? v : ''; };
-  var target = function (as) { return url + '?as=' + as + (req ? '&r=' + encodeURIComponent(req) : ''); };
+  var target = function (as) { var u = window.AMC_UI || {}; return url + '?as=' + as + (req ? '&r=' + encodeURIComponent(req) : '') + '&lang=' + (u.lang || 'ar') + '&theme=' + (u.theme || 'light'); };
   var saved = ''; try { saved = ok(localStorage.getItem(KEY)); } catch (e) { }
 
+  // تنتقل اللغة والمظهر المختاران إلى المنصة
+  var links = function () { document.querySelectorAll('[data-as]').forEach(function (a) { a.href = target(a.dataset.as); }); $('other').href = 'https://accounts.google.com/AccountChooser?hd=sr.edu.sa&continue=' + encodeURIComponent(target(saved || 'faculty')); };
+  links(); addEventListener('amc-ui', links);
   document.querySelectorAll('[data-as]').forEach(function (a) {
-    a.href = target(a.dataset.as);
     a.addEventListener('click', function () { clearTimeout(timer); try { localStorage.setItem(KEY, a.dataset.as); } catch (e) { } });
   });
-  $('other').href = 'https://accounts.google.com/AccountChooser?hd=sr.edu.sa&continue=' + encodeURIComponent(target(saved || 'faculty'));
 
   // من اختار مرة يُنقل تلقائياً في المرات التالية
   var as = ok(qs.get('as')) || saved;
