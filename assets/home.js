@@ -29,6 +29,8 @@
     fill($('next'), c.events.filter(function (e) { return e.date >= today; }).sort(by), true, 'لا توجد فعاليات قادمة معلنة حالياً. تُعلن الفعاليات الجديدة هنا أولاً.');
     fill($('past'), c.events.filter(function (e) { return e.date < today; }).sort(by).reverse(), false, 'لا توجد فعاليات سابقة.');
     if (c.contact && c.contact.email) { $('mail').href = 'mailto:' + c.contact.email; $('mail').firstChild.textContent = c.contact.email; }
+    var at = /^\d{4}-\d\d-\d\d/.exec(c.updatedAt || '');
+    if (at) { $('upd').textContent = 'آخر تحديث للمحتوى: ' + fmt(at[0], { day: 'numeric', month: 'long', year: 'numeric' }); $('upd').hidden = false; }
     if (c.contact && c.contact.place) $('place').textContent = c.contact.place;
   }
   var url = String(window.AMC_CONTENT_URL || '').trim();
