@@ -5,7 +5,7 @@
   box.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; v.currentTime = +b.dataset.s; var p = v.play(); if (p) p.catch(function () { }); });
   addEventListener('amc-ui', function () {
     var l = window.AMC_UI.lang, g = GUIDE[l]; if (l === now || !g) return; now = l;
-    v.src = 'help/faculty-guide' + (l === 'en' ? '-en' : '') + '.mp4' + V; v.poster = v.src.replace('.mp4', '.jpg'); document.getElementById('len').textContent = g.len;
+    v.src = 'help/faculty-guide' + (l === 'en' ? '-en' : '') + '.mp4' + V; v.poster = v.src.replace('.mp4', '.jpg'); document.getElementById('len').textContent = g.len + '.';
     box.replaceChildren.apply(box, g.ch.map(function (c) { var li = document.createElement('li'), b = document.createElement('button'), t = document.createElement('bdi'); b.type = 'button'; b.dataset.s = c[1]; t.dir = 'ltr'; t.textContent = Math.floor(c[1] / 60) + ':' + ('0' + Math.floor(c[1] % 60)).slice(-2); b.append(t, c[0]); li.append(b); return li; }));
   });
 })();
