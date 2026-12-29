@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com https://ictsru.github.io; font-src https://fonts.gstatic.com; img-src 'self' data: https://ictsru.github.io; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>دخول الأعضاء — مركز التقييم والقياس</title>
+<link rel="icon" type="image/png" href="assets/logos/favicon-32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<style>
+:root{--p:#501e8c;--pd:#3a1464;--pl:#f0ebf8;--b:#0a6eaa;--bd:rgba(80,30,140,.14);--ink:#241436;--mut:#6b5a80}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#f7f5fb;color:var(--ink);font:16px/1.75 Cairo,Tahoma,Arial,sans-serif}
+.in{width:min(1100px,100% - 32px);margin-inline:auto}
+.bar{background:#fff;border-bottom:1px solid var(--bd)}.bar .in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:10px}.bar img{height:40px;max-width:46%;object-fit:contain}
+.band{background:linear-gradient(110deg,#501e8c,#4a1f8a 50%,#2b3f9e);color:#fff;padding-block:34px}
+h1{margin:0;font-size:clamp(26px,4vw,36px);line-height:1.35}.band p{margin:4px 0 0}
+main{flex:1;padding-block:34px 48px}.box{width:min(620px,100%);margin-inline:auto}
+h2{margin:0 0 14px;font-size:22px}
+.go{display:block;background:#fff;border:1px solid var(--p);border-radius:4px;padding:18px 22px;margin-bottom:12px;color:var(--p);text-decoration:none}
+.go b{display:block;font-size:19px}.go span{color:var(--mut)}.go:hover{background:var(--pl)}
+.note{color:var(--mut);margin:16px 0 0}.note bdi{color:var(--ink);font-weight:700}
+a{color:var(--b)}:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.auto{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#e6f3fa;border-radius:4px;padding:12px 18px;margin-bottom:18px;color:#0b4a70;font-weight:700}
+.auto button{font:inherit;margin-inline-start:auto;background:#fff;border:1px solid var(--b);color:var(--b);border-radius:4px;min-height:40px;padding:4px 16px;cursor:pointer}
+.soon{background:#fff;border:1px solid var(--bd);border-radius:4px;padding:28px 24px;text-align:center}.soon p{margin:6px 0 0}
+footer{background:linear-gradient(110deg,#3a1464,#2e2a80);color:#fff;font-size:14px}footer .in{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:16px}
+.badge{background:rgba(255,255,255,.18);border-radius:20px;padding:1px 10px;font-weight:700}
+.r{display:flex;gap:12px;align-items:stretch}.sup{direction:ltr;background:#fff;color:var(--pd);border-radius:4px;padding:8px 14px}.sup a{color:var(--p);font-weight:700;text-decoration:none}
+.itoc{background:#fff;border-radius:4px;padding:4px 9px;line-height:0}.itoc img{height:32px}
+</style>
+<link rel="stylesheet" href="https://ictsru.github.io/brand/css/sru-tech-bg.css">
+</head>
+<body>
+<div class="bar"><div class="in"><img src="assets/logos/logo-sru.png" alt="جامعة سليمان الراجحي"><img src="assets/logos/logo-ictd.png" alt="الإدارة التنفيذية للاتصالات وتقنية المعلومات"></div></div>
+<header class="band sru-tech-bg"><div class="in"><h1>مركز التقييم والقياس</h1><p>تسليم الاختبارات، وحجز مكان التصحيح، ومواعيد تحليل النتائج</p></div></header>
+<main class="in"><div class="box">
+  <div class="auto" id="auto" role="status" hidden><span id="autoText"></span><button type="button" id="stop">إيقاف</button></div>
+  <div class="soon" id="soon" hidden><h2>المنصة قيد التجهيز</h2><p>للاستفسار: <a href="mailto:assessment@sr.edu.sa"><bdi dir="ltr">assessment@sr.edu.sa</bdi></a></p></div>
+  <div id="choices"><h2>دخول الأعضاء</h2>
+    <a class="go" data-as="faculty" href="#"><b>عضو هيئة التدريس</b><span>تسليم الاختبارات والحجوزات ومتابعة طلباتي</span></a>
+    <a class="go" data-as="center" href="#"><b>منسوبو المركز</b><span>استقبال الطلبات والحجوزات وإدارة المحتوى</span></a></div>
+  <p class="note" id="foot">الدخول بحسابك الجامعي <bdi dir="ltr">@sr.edu.sa</bdi> من صفحة Google الرسمية، ويقتصر على القائمة المعتمدة لدى المركز. يُسجَّل كل دخول. <a id="other" href="#">الدخول بحساب جامعي آخر</a></p>
+  <noscript><p class="note">فعّل JavaScript في المتصفح لتعمل روابط الدخول.</p></noscript>
+</div></main>
+<footer class="sru-tech-bg-dark"><div class="in"><div>منصة مركز التقييم والقياس <span class="badge" dir="ltr">v1.0</span><br>الإدارة التنفيذية للاتصالات وتقنية المعلومات</div>
+<div class="r"><div class="sup">For Support: <a href="mailto:itoc@sr.edu.sa">itoc@sr.edu.sa</a></div><a class="itoc" href="https://ictsru.github.io/ITOC/#forms"><img src="assets/logos/logo-itoc.png" alt="ITOC — IT Operations Center"></a></div></div></footer>
+<script src="config.js"></script><script src="assets/app.js"></script>
+</body></html>
