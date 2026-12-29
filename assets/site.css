@@ -7,6 +7,7 @@ body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#f7
 .band{background:linear-gradient(110deg,#501e8c,#4a1f8a 50%,#2b3f9e);color:#fff;padding-block:34px}
 h1{margin:0;font-size:clamp(26px,4vw,36px);line-height:1.35}.band p{margin:4px 0 0}
 main{flex:1;padding-block:34px 48px}.box{width:min(620px,100%);margin-inline:auto}
+.beta{display:inline-flex;align-items:center;gap:7px;background:#ffc845;color:#3a1464;border-radius:4px;padding:5px 12px;font-size:16px;font-weight:800;line-height:1.5;white-space:nowrap;vertical-align:middle}h1 .beta{margin-inline-start:14px}.hero .beta{font-size:19px;padding:6px 16px}@media(max-width:560px){h1 .beta{display:flex;width:fit-content;margin:6px 0 4px}}
 h2{margin:0 0 14px;font-size:22px}
 .go{display:block;background:#fff;border:1px solid var(--p);border-radius:4px;padding:18px 22px;margin-bottom:12px;color:var(--p);text-decoration:none}
 .go b{display:block;font-size:19px}.go span{color:var(--mut)}.go:hover{background:var(--pl)}
